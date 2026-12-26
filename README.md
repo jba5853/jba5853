@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-  <img src="banner-light.svg" alt="Jia Arora. I build AI tools people can use in the real world." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="jia-dark.svg">
+  <img src="jia-light.svg" alt="Jia Arora." width="100%">
 </picture>
 
 I'm a junior at Penn State studying computer science and math. I like problems where technology meets people: law, education, accessibility, and public policy.
@@ -21,4 +21,4 @@ Captain of Penn State's varsity debate team, Girls Who Code instructor, and form
 
 ### Say hi
 
-[Portfolio](https://jba5853.github.io) · [LinkedIn](https://www.linkedin.com/in/arorajia/) · [Email](mailto:jia.aroraa19@gmail.com)
+[Resume](resume.pdf) · [Portfolio](https://jba5853.github.io) · [LinkedIn](https://www.linkedin.com/in/arorajia/) · [Email](mailto:jia.aroraa19@gmail.com)
