@@ -3,20 +3,21 @@
   <img src="banner-light.svg" alt="Jia Arora. I build AI tools people can use in the real world." width="100%">
 </picture>
 
-I'm a junior at Penn State studying computer science and math. I work on applied AI, most recently wearables, and I'm especially interested in legal tech.
+I'm a junior at Penn State studying computer science and math. I like problems where technology meets people: law, education, accessibility, and public policy.
 
-### Featured: [Glance](https://github.com/jba5853/Pick-and-Ask)
+### What I've worked on
 
-**Point at anything. Get walked through it, hands-free.**
+| Area | |
+|:--|:--|
+| **Legal AI** | Research and drafting assistants for attorneys, and voice agents for legal-aid organizations, at Wingman Law |
+| **AI in education** | A hands-on AI Education Lab and AI tool evaluations at Penn State's AI Commons |
+| **Computer vision** | Research on estimating calf body weight from 3D images |
+| **Machine learning for finance** | [Weekly S&P 500 direction models](https://github.com/jba5853/sp500-prediction) using logistic regression and random forests |
+| **Wearables** | [Glance](https://github.com/jba5853/Pick-and-Ask), a hands-free helper for setting up and fixing things |
 
-Take a photo with Meta smart glasses or a phone. Glance identifies the device, finds the official instructions, and coaches you through the job one step at a time.
+### Away from the keyboard
 
-`Python` `FastAPI` `Claude API` `WhatsApp webhooks` `235 automated tests`
-
-### Also working on
-
-- **Applied AI at Penn State's AI Commons:** wearable AI prototypes and a hands-on AI Education Lab
-- **3D computer vision research:** estimating calf body weight with smart glasses and Record3D
+Captain of Penn State's varsity debate team, Girls Who Code instructor, and former head of a Model UN press team.
 
 ### Say hi
 
